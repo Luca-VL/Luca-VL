@@ -1,5 +1,7 @@
-  Hi there 👋
- - I’m currently a student learning Cyber Security at LBU
+  Hello there 👋
+ - I’m currently a student learning Cyber Security at LBU.
+ - Previously attended Sixth Form at Archbishop Holgate's School in York.
+ - Studied A-Level Maths, Physics and Computer Science.
 
 <!--
 **Luca-VL/Luca-VL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
